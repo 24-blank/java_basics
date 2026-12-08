@@ -11,7 +11,7 @@ public class shoppingCart {
         System.out.println("Welcome to the Shopping Cart!");
         Scanner sc = new Scanner(System.in);
         
-        System.out.print("What would you like to buy: ");
+        System.out.print("What would you like to buy?: ");
         item = sc.nextLine();
 
         System.out.print("How many " + item + " would you like to buy: ");
@@ -22,7 +22,7 @@ public class shoppingCart {
 
         total = quantity * price;
 
-        System.out.println("You have purchased " + quantity + " " + item + "(s) at $" + price + " each.");
+        System.out.println("\nYou have purchased " + quantity + " " + item + "(s) at $" + price + " each.");
         System.out.println("Your total is: $" + total);
 
         sc.close();
